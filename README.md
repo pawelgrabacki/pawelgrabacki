@@ -1,1 +1,1 @@
-Hi, I'm Paweł. I'm a Tech Art specialist moving into DevOps, working with AWS, GCP Terraform, Docker and GitHub Actions.
+Tech Art & DevOps
