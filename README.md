@@ -1,4 +1,4 @@
-Hi, I'm Paweł — a 3D technical artist at Resimo, building an interactive real estate sales app.
+Hi, I'm Paweł — a 3D Technical artist at Resimo, building an interactive real estate sales app.
 I'm moving toward DevOps: I automate our build and asset pipelines, and spend my side time on CI/CD, containers and infrastructure-as-code.
 
 **Things I'm building**
