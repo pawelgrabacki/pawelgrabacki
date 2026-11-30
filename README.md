@@ -7,7 +7,7 @@ I'm moving toward DevOps: I automate our build and asset pipelines, and spend my
 
 
 **Writing & talks**
-- [Propane Torch - Prop Breakdown - Games Artist](https://gamesartist.co.uk/propane-torch/)
+- [Propane Torch - Prop Breakdown - Games Artist Article](https://gamesartist.co.uk/propane-torch/)
 
 
 **Elsewhere:** [artstation](https://www.artstation.com/pawelgrabacki) · [linkedIn](https://www.linkedin.com/in/pawelgrabacki/)
