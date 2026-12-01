@@ -17,6 +17,7 @@ Hi, I'm Paweł — a 3D Technical Artist at Resimo (building an interactive real
 
 **3D & Game dev**
 - [unreal-dev](https://github.com/pawelgrabacki/unreal-dev) — Unreal Engine 5 sandbox for projects, prototypes, and experiments.
-- Writing: [Propane Torch — Prop Breakdown (Games Artist)](https://gamesartist.co.uk/propane-torch/)
+- Writing: [Propane Torch — Prop Breakdown (Games Artist)](https://gamesartist.co.uk/propane-torch/)  
+
 
 **Elsewhere:** [LinkedIn](https://www.linkedin.com/in/pawelgrabacki/) · [ArtStation](https://www.artstation.com/pawelgrabacki)
