@@ -3,7 +3,7 @@ I'm moving toward DevOps: I automate our build and asset pipelines, and spend my
 
 **Things I'm building**
 - [unreal-dev](https://github.com/pawelgrabacki/unreal-dev) — Unreal Engine 5 sandbox for projects, prototypes and experiments.
-- [terraform-gke-platform](https://github.com/pawelgrabacki/terraform-gke-platform) — Automated GKE platform provisioning with terraform and GitHub Actions.
+- [terraform-gke-platform](https://github.com/pawelgrabacki/jenkins-gke-pipeline) — A small Python/Flask web app with a full CI/CD pipeline.GitHub Actions.
 
 
 **Writing & talks**
