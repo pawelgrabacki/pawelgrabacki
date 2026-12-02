@@ -21,5 +21,5 @@ Hi, I'm Paweł — a 3D Technical Artist at Resimo (building an interactive real
 
 
 
-**Elsewhere:**  · [LinkedIn](https://www.linkedin.com/in/pawelgrabacki/) · [Youtube](https://www.youtube.com/@pawelgrabacki)·[Artstation](https://www.artstation.com/pawelgrabacki)
+**Elsewhere:**  · [LinkedIn](https://www.linkedin.com/in/pawelgrabacki/) · [Youtube](https://www.youtube.com/@pawelgrabacki) · [Artstation](https://www.artstation.com/pawelgrabacki)
 
