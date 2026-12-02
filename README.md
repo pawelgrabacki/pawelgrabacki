@@ -20,4 +20,6 @@ Hi, I'm Paweł — a 3D Technical Artist at Resimo (building an interactive real
 - Writing: [Propane Torch — Prop Breakdown (Games Artist)](https://gamesartist.co.uk/propane-torch/)  
 
 
-**Elsewhere:** [LinkedIn](https://www.linkedin.com/in/pawelgrabacki/) · [ArtStation](https://www.artstation.com/pawelgrabacki)
+
+**Elsewhere:** [artstation](https://www.artstation.com/pawelgrabacki) · [linkedIn](https://www.linkedin.com/in/pawelgrabacki/) · [youtube](https://www.youtube.com/@pawelgrabacki) 
+
