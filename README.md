@@ -7,7 +7,7 @@ Hi, I'm Paweł — a Technical Artist at Resimo (building an interactive real es
 
 **Skills and where to see them**
 - Jenkins / Groovy, Docker: [jenkins-gke-pipeline](https://github.com/pawelgrabacki/jenkins-gke-pipeline)
-- Kubernetes (basics): [kubernetes-lab](https://github.com/pawelgrabacki/kubernetes-lab)
+- Kubernetes (basics): [k8s-tests](https://github.com/pawelgrabacki/k8s-tests)
 - Terraform / HCL: [terraform-tests](https://github.com/pawelgrabacki/terraform-tests)
 - Ansible, Linux (RHEL family): [ansible-setup](https://github.com/pawelgrabacki/ansible-setup)
 - Python: [jenkins-gke-pipeline](https://github.com/pawelgrabacki/jenkins-gke-pipeline) (Flask app), [mask-extractor](https://github.com/pawelgrabacki/mask-extractor)
