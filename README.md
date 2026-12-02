@@ -12,7 +12,7 @@ Hi, I'm Paweł — a Technical Artist at Resimo (building an interactive real es
 - Python: [jenkins-gke-pipeline](https://github.com/pawelgrabacki/jenkins-gke-pipeline) (Flask app), [mask-extractor](https://github.com/pawelgrabacki/mask-extractor)
 
 **Currently**
-- Migrating jenkins-gke-pipeline to GKE + Terraform
+- Working on jenkins-gke-pipeline project
 - Building a Go project
 - Preparing for CCNA 200-301 — exam in Feb 2027
 - B.Eng. in Networking, DSW Ideis University (expected Mar 2028)
