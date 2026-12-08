@@ -19,7 +19,7 @@ Hi, I'm Paweł, a Technical Artist at Resimo (we build an interactive real estat
 - B.Eng. in Networking, DSW Ideis University (expected Mar 2028)
 
 ## Technical Art Projects
-- [mask-extractor](https://github.com/pawelgrabacki/mask-extractor) Python tool that extracts alpha channels into separate bitmaps for use in tools such as Substance.
+- [mask-extractor](https://github.com/pawelgrabacki/mask-extractor) Python tool that extracts alpha channels into separate bitmaps for use in workflow with tools such as Substance.
 - [unreal-dev](https://github.com/pawelgrabacki/unreal-dev) Unreal Engine 5 sandbox for projects, prototypes, and experiments.
 - Writing: [Propane Torch Prop Breakdown (Games Artist)](https://gamesartist.co.uk/propane-torch/)
 
