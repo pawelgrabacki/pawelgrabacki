@@ -8,6 +8,7 @@ Hi, I'm Paweł, a Technical Artist at Resimo (an interactive real estate sales a
 ## Technical Art Projects
 - [texture-kit](https://github.com/pawelgrabacki/texture-kit): Python CLI for texture processing, published on [PyPI](https://pypi.org/project/texture-kit/). Extracts alpha channels from PNG textures as grayscale masks for workflows with tools such as Substance.
 - Writing: [Propane Torch Prop Breakdown](https://gamesartist.co.uk/propane-torch/) (Games Artist)
+- [unreal-dev](https://github.com/pawelgrabacki/unreal-dev): Unreal Engine 5 sandbox for prototypes and experiments.
 
 ## Currently
 - Building jenkins-gke-pipeline
