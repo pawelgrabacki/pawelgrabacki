@@ -2,8 +2,6 @@ Hi, I'm Paweł, a Technical Artist at Resimo (an interactive real estate sales a
 
 ## DevOps Projects
 - [jenkins-gke-pipeline](https://github.com/pawelgrabacki/jenkins-gke-pipeline): Jenkins CI/CD for a Dockerized Flask app on GKE, with GCP infrastructure in Terraform. *In progress*
-- [ansible-setup](https://github.com/pawelgrabacki/ansible-setup): Ansible home lab that installs and removes web servers across 4 Linux VMs.
-- [terraform-tests](https://github.com/pawelgrabacki/terraform-tests): One Terraform configuration that creates storage resources on AWS, GCP and Azure.
 
 **Tools:** Jenkins · Docker · Kubernetes · Terraform · Ansible · Linux (RHEL family) · Python · GCP · AWS
 
