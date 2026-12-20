@@ -1,7 +1,7 @@
 Hi, I'm Paweł, a Technical Artist at Resimo (an interactive real estate sales app), moving into DevOps with a focus on GCP and AWS. At work, I build 3D content pipelines and internal tools for Unreal Engine. In my own time, I build CI/CD pipelines, containers and infrastructure as code.
 
 ## DevOps Projects
-- [jenkins-gke-pipeline](https://github.com/pawelgrabacki/jenkins-gke-pipeline): Jenkins CI/CD for a Dockerized Flask app on GKE, with GCP infrastructure in Terraform. *In progress*
+- [jenkins-gke-pipeline](https://github.com/pawelgrabacki/jenkins-gke-pipeline): Jenkins CI/CD for a Dockerized Flask app on GKE, with GCP infrastructure in Terraform.
 
 **Tools:** Jenkins · Docker · Kubernetes · Terraform · Ansible · Linux (RHEL family) · Python · GCP · AWS
 
