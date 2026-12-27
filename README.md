@@ -1,6 +1,6 @@
 # Paweł Grabacki
 
-DevOps Engineer , with a focus on GCP and AWS.
+DevOps Engineer with a focus on GCP and AWS.
 
 - Technical Artist at Resimo, building 3D content pipelines and internal tools for Unreal Engine.
 - Building [jenkins-gke-pipeline](https://github.com/pawelgrabacki/jenkins-gke-pipeline), Jenkins CI/CD for a Dockerized Flask app on GKE, with infrastructure in Terraform.
