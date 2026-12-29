@@ -9,6 +9,6 @@ DevOps Engineer with a focus on GCP and AWS.
 - Preparing for the CCNA 200-301 exam.
 
 ---
-**Tools:** Linux · Bash · Python · Docker · Jenkins · Terraform · Kubernetes (GKE, EKS) · GCP · AWS · Unreal Engine (C++)
+**Tools:** Linux(Debian/CentOS)· Bash · Python · Docker · Jenkins · Terraform · Kubernetes (GKE, EKS) · GCP · AWS · Unreal Engine (C++)
 
 [LinkedIn](https://www.linkedin.com/in/pawelgrabacki/) · [YouTube](https://www.youtube.com/@pawelgrabacki) · [ArtStation](https://www.artstation.com/pawelgrabacki)
